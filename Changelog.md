@@ -38,8 +38,6 @@
 
 # Changelog | 0.0.2a
 
-# Game Project Changelog
-
 ## Updates and Fixes
 
 ### Loading Times
