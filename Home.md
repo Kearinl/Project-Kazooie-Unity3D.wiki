@@ -1,21 +1,19 @@
 # Project-Kazooie-Unity3D 2022.3.26f1 [WIKI]
 
------------------------------------------------------------------ 
+------------------------------------------------------------------------------------
 
-"Project Kazooie" is a fan-made remake inspired by Kearin L the original game "Banjo-Kazooie" is developed by Rare Ltd.
+"Project Kazooie" is a fan-made remake inspired by Kearin L. The original game "Banjo-Kazooie" is developed by Rare Ltd.
 Game Concept and Design.
-
-------------------------------------------------------------
-
-## Banjo-Kazooie Characters and World:
-
-"Banjo-Kazooie" and all related characters, locations, and assets are the intellectual property of Rare Ltd. All rights reserved. This project is a non-profit, fan-made tribute to the original game.
 
 ------------------------------------------------------------------------------------
 
-## Disclaimer:
+## Disclaimer
 
 "Project Kazooie" is a non-profit, fan-made project. It is not intended for commercial use, and we do not claim ownership over any of the original Banjo-Kazooie assets or intellectual property.
+
+**Banjo-Kazooie Characters and World:**
+
+"Banjo-Kazooie" and all related characters, locations, and assets are the intellectual property of Rare Ltd. All rights reserved. This project is a non-profit, fan-made tribute to the original game.
 
 ------------------------------------------------------------------------------------
 
@@ -32,20 +30,20 @@ So grab your backpack and get ready to embark on a grand adventure filled with h
 ## How To Help Test?
 
 1. First of all, you must read all the information above with Credits/Disclaimer: 
-Once you have done that move to step 2.
+   Once you have done that, move to step 2.
 
-2. Download Project Kazooie Here:
-In Releases Section
+2. Download Project Kazooie here:
+   - In the Releases Section
 
-You may now start helping me test this fan made project! If you need any help reach out to us in our Discord.
+You may now start helping me test this fan-made project! If you need any help, reach out to us on our Discord.
 
-Please report all bugs on our GitHub Issues Page please
+Please report all bugs on our GitHub Issues Page.
 
 ------------------------------------------------------------------------------------
 
 ## Discord
 
-Interested in helping "Project Kazooie" with Bug testing please join our discord, with our community of discord members all fans of Banjo Kazooie welcome.
+Interested in helping "Project Kazooie" with bug testing? Please join our Discord community. All fans of Banjo-Kazooie are welcome!
 
 Discord Invite Link:
 [https://discord.gg/zCZw3vN4t7](https://discord.gg/zCZw3vN4t7)
@@ -54,9 +52,9 @@ Discord Invite Link:
 
 ## Credits
 
-- Programming - [https://github.com/Kearinl](https://github.com/Kearinl)
-- Models | Animations -[ https://github.com/ItsAPT](https://github.com/ItsAPT)
-- Models | Rips - [https://sketchfab.com/Facts_about_BK/](https://sketchfab.com/Facts_about_BK/)
-- Cutscenes - [@LankyTurtleMedia](https://www.youtube.com/@LankyTurtleMedia)
+- **Programming** - [Kearin L](https://github.com/Kearinl)
+- **Models | Animations** - [ItsAPT](https://github.com/ItsAPT)
+- **Models | Rips** - [Facts_about_BK](https://sketchfab.com/Facts_about_BK/)
+- **Cutscenes** - [@LankyTurtleMedia](https://www.youtube.com/@LankyTurtleMedia)
 
 ------------------------------------------------------------------------------------
