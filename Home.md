@@ -1,8 +1,5 @@
 # Project-Kazooie-Unity3D 2022.3.26f1 [WIKI]
 
-
-## Alpha 0.0.1 Gameplay:
-(https://www.youtube.com/watch?v=np0puAbgtl0&ab_channel=HappyDayzGames "Alpha ") 
 ----------------------------------------------------------------- 
 
 "Project Kazooie" is a fan-made remake inspired by Kearin L the original game "Banjo-Kazooie" is developed by Rare Ltd.
@@ -21,11 +18,6 @@ Game Concept and Design.
 "Project Kazooie" is a non-profit, fan-made project. It is not intended for commercial use, and we do not claim ownership over any of the original Banjo-Kazooie assets or intellectual property.
 
 ------------------------------------------------------------------------------------
-
-## Custom Cutscenes From This Youtube Please Subscribe To Them They Are Amazing At What They Do:
-[@LankyTurtleMedia](https://www.youtube.com/@LankyTurtleMedia)
-
------------------------------------------------------------------ 
 
 ## About Project Kazooie
 
@@ -51,12 +43,6 @@ Please report all bugs on our GitHub Issues Page please
 
 ------------------------------------------------------------------------------------
 
-## Banjo|Kazooie Animation Controller
-
-[![Animation Controller](https://i.imgur.com/qc6FenR.png)](https://i.imgur.com/qc6FenR.png)
-
-------------------------------------------------------------------------------------
-
 ## Discord
 
 Interested in helping "Project Kazooie" with Bug testing please join our discord, with our community of discord members all fans of Banjo Kazooie welcome.
@@ -71,5 +57,6 @@ Discord Invite Link:
 - Programming - [https://github.com/Kearinl](https://github.com/Kearinl)
 - Models | Animations -[ https://github.com/ItsAPT](https://github.com/ItsAPT)
 - Models | Rips - [https://sketchfab.com/Facts_about_BK/](https://sketchfab.com/Facts_about_BK/)
+- Cutscenes - [@LankyTurtleMedia](https://www.youtube.com/@LankyTurtleMedia)
 
 ------------------------------------------------------------------------------------
