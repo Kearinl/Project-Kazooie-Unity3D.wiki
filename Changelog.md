@@ -38,8 +38,6 @@
 
 # _Changelog | 0.0.2a_
 
-**Updates and Fixes**
-
 **Loading Times**
 - **Loading times have been mostly fixed.**
 - **Fixed loading game object:** 
