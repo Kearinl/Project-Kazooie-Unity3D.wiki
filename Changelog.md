@@ -34,3 +34,50 @@
 - NPCs, triggers, and objects for Gruntilda's Lair (GL1).
 - Music triggers in sub-zones.
 - Swimming animations and player controller.
+
+
+# Changelog | 0.0.2a
+
+# Game Project Changelog
+
+## Updates and Fixes
+
+### Loading Times
+- **Loading times have been mostly fixed.**
+- **Fixed loading game object:** 
+  - For the "Loading Scene" with a rotating Jiggy in the bottom right.
+
+### Save/Load System
+- **Fixed Save/Load system:**
+  - Includes all levels in the game.
+  - Properly handles NPCs, Items, MapID, and Triggers.
+- **Main menu:**
+  - Fixed "Continue" and "New Game" buttons.
+  - Both buttons are now correctly linked to the Save/Load system.
+
+### Character Updates
+- **Topper/Bawl/Colliwobble:**
+  - Re-modelled by [ItsAPT](https://github.com/ItsAPT).
+  - New idle, walk, and death animations added.
+  - New textures for Bawl and Colliwobble coming soon.
+
+### Navigation and AI
+- **Fixed all MapID navmesh for AI:**
+  - Improved navigation for AI characters.
+
+### Game Mechanics
+- **Respawn System:**
+  - If you die, you will respawn at the start of the level.
+  - If you die with no lives left, you will enter the "Game Over" screen, then return to the main menu.
+- **4-Player Split Screen:**
+  - Fixed issues with 4-player split screen.
+  - Sensitivity adjustments are still needed.
+
+### Map and Triggers
+- **Fixed MM trigger entrance:**
+  - Resolved entrance issues in the MM trigger.
+- **New Jiggy Added:**
+  - A Jiggy has been added to the 2nd level (non-interactable).
+
+### Cutscenes
+- **All cutscenes are now skippable.**
