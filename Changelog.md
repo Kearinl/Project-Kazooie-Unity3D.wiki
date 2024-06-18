@@ -37,7 +37,7 @@
 
 ## Additional Updates
 
-### Items Function Collection and UI Integration
+## Items Function Collection and UI Integration
 - **Honeycomb**: Working
 - **Extra Honeycomb**: Working
 - **Extra Lives**: Working
@@ -48,12 +48,12 @@
 
 These items are now functional and have been spawned in Mumbo's Mountain, except in Mumbo's Hut and Termite Mound sub-zones, which still need to be added.
 
-### Map and Mechanics Updates
+## Map and Mechanics Updates
 - Reworked grounding surfaces for Banjo vs. Kazooie, making hills in Mumbo's Mountain slippery for Banjo.
 - Improved AI with the Save/Load system fix.
 - Added UI elements for Jinjos, Items, HP, new Banjo life image, Air, Honeycombs, and empty hit UI.
 
-### Main Menu and Upcoming Features
+## Main Menu and Upcoming Features
 - Continued improvements to the Main Menu, particularly the Continue option, which will need further work in the next patch.
 - Upcoming feature: More NPCs and fleshing out of Spiral Mountain, Gruntilda's Lair 1, and Mumbo's Mountain in the next patch, including working dialogs, triggers, NPCs, and music.
 - Upcoming feature: Using Jiggies to open maps.
