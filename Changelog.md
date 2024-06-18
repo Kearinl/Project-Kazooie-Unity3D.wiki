@@ -35,8 +35,6 @@
 - Music triggers in sub-zones.
 - Swimming animations and player controller.
 
-## Additional Updates
-
 ## Items Function Collection and UI Integration
 - **Honeycomb**: Working
 - **Extra Honeycomb**: Working
