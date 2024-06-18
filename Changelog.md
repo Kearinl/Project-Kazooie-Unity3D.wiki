@@ -1,6 +1,6 @@
 # _Changelog | 0.0.3a_
 
-**New Features**
+## New Features
 - Added all missing UI elements from the Banjo pause menu (e.g., Jiggys, Mumbo Tokens).
 - Introduced a new cutscene when entering Gruntilda's Lair.
 - Reworked Main Menu scene with new random music rotations and visual changes.
@@ -11,7 +11,7 @@
 - New moves added: `C + attack`, `C + mouse wheel down`, `C + mouse wheel up`.
 - 4-player split screen option with fixed Y-axis on controllers.
 
-**Updates**
+## Updates
 - Half reworked Mumbo's Mountain with new textures and some models.
 - Fixed enemy AI follow/movement speed to synchronize with animations.
 - Added pushback to the player from enemies via Rigidbody script.
@@ -22,18 +22,41 @@
 - Fixed all teleportation issues between maps (SM-GL1/GL1-SM/GL1-MM/MM-GL1).
 - Added all the MM items into the spawns (e.g., Notes, Mumbo Tokens) which now work with the UI and save/load system.
 
-**Bug Fixes**
+## Bug Fixes
 - Fixed Cauliwobble honeycomb spawner in Spiral Mountain.
 - Fixed isClimbing script from always running up walls.
 - Addressed issues with water mechanics.
 - Fixed various issues related to map teleportation.
 
-**Ongoing Work**
+## Ongoing Work
 - Dialogue systems for new zones.
 - NPCs, triggers, and objects for Mumbo's Mountain (MM).
 - NPCs, triggers, and objects for Gruntilda's Lair (GL1).
 - Music triggers in sub-zones.
 - Swimming animations and player controller.
+
+## Additional Updates
+
+### Items Function Collection and UI Integration
+- **Honeycomb**: Working
+- **Extra Honeycomb**: Working
+- **Extra Lives**: Working
+- **Mumbo Tokens**: Working
+- **Musical Notes**: Working
+- **Jiggies**: Working
+- **Blue Eggs**: Working
+
+These items are now functional and have been spawned in Mumbo's Mountain, except in Mumbo's Hut and Termite Mound sub-zones, which still need to be added.
+
+### Map and Mechanics Updates
+- Reworked grounding surfaces for Banjo vs. Kazooie, making hills in Mumbo's Mountain slippery for Banjo.
+- Improved AI with the Save/Load system fix.
+- Added UI elements for Jinjos, Items, HP, new Banjo life image, Air, Honeycombs, and empty hit UI.
+
+### Main Menu and Upcoming Features
+- Continued improvements to the Main Menu, particularly the Continue option, which will need further work in the next patch.
+- Upcoming feature: More NPCs and fleshing out of Spiral Mountain, Gruntilda's Lair 1, and Mumbo's Mountain in the next patch, including working dialogs, triggers, NPCs, and music.
+- Upcoming feature: Using Jiggies to open maps.
 
 
 # _Changelog | 0.0.2a_
